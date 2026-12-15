@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Documentation & Support — Attachment Checker by Unicordion</title><style>body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#172b4d}h1{color:#0747a6}a{color:#0052cc}.tag{color:#5e6c84}</style></head><body>
+<h1>Documentation &amp; Support — Attachment Checker by Unicordion</h1>
+<p>Get started with Attachment Checker in Jira Cloud in under two minutes, or reach out anytime for help.</p>
+<p><strong>Need help?</strong> Email <a href="mailto:unicordion@proton.me">unicordion@proton.me</a> with your question or feature request. We typically respond within 1 business day.</p>
+<h2>Quick Start Guide</h2>
+<ol>
+<li><strong>Open the admin page:</strong> In Jira settings, open <strong>Attachment Checker</strong> under Apps. You need Jira administrator permission.</li>
+<li><strong>Set your allowlist:</strong> Enter the file extensions your site allows, for example <code>pdf, png, jpg, docx, xlsx, zip</code>. Matching is case-insensitive and uses the final extension, so <code>report.PDF</code> is allowed and <code>archive.tar.gz</code> is checked as <code>gz</code>.</li>
+<li><strong>Choose a mode:</strong> <em>Remove</em> deletes disallowed attachments after upload and comments on the issue. <em>Warn only</em> leaves the file and just comments.</li>
+<li><strong>Turn enforcement on:</strong> Enforcement ships off. Nothing is removed until you enable it.</li>
+</ol>
+<h2>Frequently Asked Questions</h2>
+<h3>Does it prevent uploads?</h3>
+<p>No. Jira does not let apps block an upload before it happens. Attachment Checker removes a disallowed attachment automatically shortly after upload and comments on the issue explaining why. Between upload and removal the file briefly exists in Jira.</p>
+<h3>What happens to files with no extension?</h3>
+<p>While enforcement is on, extensionless files are treated as not allowed and are removed (or warned about, in warn-only mode).</p>
+<h3>Does it check existing attachments?</h3>
+<p>No. Only attachments uploaded after enforcement is enabled are checked. Existing attachments are untouched.</p>
+<h3>Who can change the allowlist?</h3>
+<p>Only Jira administrators. The check runs server-side on every configuration read and save.</p>
+<h3>Does Attachment Checker send any data outside Jira?</h3>
+<p>No. It is built 100% on Atlassian Forge with zero external servers or network egress. Your allowlist is stored in Forge storage inside Atlassian, and no personal data is stored. See our <a href="privacy.html">Privacy Policy</a>.</p>
+<p><a href="index.html">Attachment Checker</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p></body></html>

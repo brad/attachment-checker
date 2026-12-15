@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy — Attachment Checker by Unicordion</title><style>body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#172b4d}h1{color:#0747a6}a{color:#0052cc}.tag{color:#5e6c84}</style></head><body>
+<h1>Privacy Policy — Attachment Checker by Unicordion</h1>
+<p class="tag">Runs on Atlassian · Zero data egress</p>
+<p>Effective Date: December 14, 2026 · Last Updated: December 14, 2026</p>
+<p><strong>Summary:</strong> Attachment Checker is a pure Atlassian Forge application with zero external servers, zero third-party analytics, and zero data egress. It checks attachment file extensions against an admin-managed allowlist and removes disallowed attachments after upload.</p>
+<h2>1. Who We Are</h2>
+<p>Attachment Checker (“the App”) is developed and maintained by <strong>Unicordion</strong> (“we,” “us,” or “our”). Questions about this policy can be sent to <a href="mailto:unicordion@proton.me">unicordion@proton.me</a>.</p>
+<h2>2. Data Architecture &amp; Hosting</h2>
+<ul>
+<li><strong>No external servers:</strong> We do not operate backend servers or databases for the App.</li>
+<li><strong>No external network requests:</strong> The App manifest declares zero external egress domains. Your Jira data never leaves Atlassian’s cloud boundary.</li>
+<li><strong>Configuration storage:</strong> The admin allowlist and settings are stored in Atlassian Forge storage (key-value store) inside Atlassian, tied to your site’s installation. No configuration is sent to us.</li>
+<li><strong>Attachment handling:</strong> When an attachment is created, the App reads its filename and extension inside Jira. If the extension is not allowed and enforcement is on, the App removes the attachment and posts an explanatory comment on the issue. Attachment contents are never read, copied, or exported.</li>
+<li><strong>Data residency:</strong> All processing happens inside Atlassian Forge and your Jira Cloud site, so residency follows your site’s Atlassian settings.</li>
+</ul>
+<h2>3. Personal Data</h2>
+<ul>
+<li>The App does not copy, export, or store personal data. It stores only the admin configuration described above, which contains no personal data.</li>
+<li>The App collects no telemetry, behavioral tracking, advertising identifiers, or third-party cookies.</li>
+</ul>
+<h2>4. Permissions &amp; Jira API Access</h2>
+<p>The App requests only the Jira scopes it needs: reading and writing Jira issues and attachments, and Forge app storage. Removal and comments run as the app user; configuration changes require Jira administrator permission, checked server-side on every save.</p>
+<h2>5. Support &amp; Marketplace Communications</h2>
+<p>If you email us for support or buy a license through the Atlassian Marketplace, we may receive your contact details solely to answer you, provide support, or meet licensing and tax recordkeeping obligations. We never sell or rent customer information.</p>
+<h2>6. Data Retention &amp; Deletion</h2>
+<ul>
+<li>Your Jira administrators control retention and deletion of issues and attachments directly in Jira.</li>
+<li>Uninstalling the App immediately revokes its access to your Jira site and removes its stored configuration.</li>
+<li>You can ask us to delete your support emails anytime at <a href="mailto:unicordion@proton.me">unicordion@proton.me</a>.</li>
+</ul>
+<h2>7. Your Privacy Rights (GDPR / CCPA)</h2>
+<p>For data in Jira, your organization’s Jira administrator is the data controller and can manage or erase it with Atlassian’s tools. For support emails held by Unicordion, email <a href="mailto:unicordion@proton.me">unicordion@proton.me</a> and we will respond within 30 days.</p>
+<h2>8. Changes to This Policy</h2>
+<p>We may update this policy to reflect platform or feature changes. Updates are posted here with a new “Last Updated” date.</p>
+<p><a href="index.html">Attachment Checker</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p></body></html>
